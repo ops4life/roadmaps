@@ -224,6 +224,11 @@ button{font:inherit;color:inherit}
   #otto-bubble{ right:14px; bottom:82px; }
   #otto-greet{ right:80px; bottom:24px; }
 }
+  /* no zoom on tap: double-tap zoom off (pinch still works); iOS zooms into focused fields under 16px */
+  html { touch-action: manipulation; }
+  @media (pointer: coarse) {
+    input, textarea, select { font-size: 16px !important; }
+  }
 </style>
 </head>
 <body>
